@@ -5,13 +5,13 @@ Link: https://timtsoitt.netlify.app/
 
 - Assuming you are user 21406f6d-787f-4db2-b02b-d38e3f892133, how to get the private data of user ed8fd34e-3c57-47f9-9cfa-594bb74ca8b5 by sql injection ?
 ```
-# Copy the node.js server code snipper as app.js
+# Copy the node.js server code snippet as app.js
 node app.js
 curl "http://127.0.0.1:3000?user=\"or%20user!=\""
 ```
 
 - How to prevent sql injection vulnerability above by improving the flawed code?
-  - Implement input validation/ sanitizing, let say filter specical characterss (--, //, ", ') that can be used to sql injection.
+  - Implement input validation/ sanitization, let say filter specical characters (--, //, ", ') that can be used to exploit sql injection.
   - Prepared Statements 
 
 - How to prevent sql injection vulnerability above by applying infrastructural tools
