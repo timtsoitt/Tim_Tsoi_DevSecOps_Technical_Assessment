@@ -1,0 +1,7 @@
+{
+  "dependencies": {
+    "alasql": "^1.7.3",
+    "koa": "^2.13.4",
+    "netlify-cli": "^10.5.1"
+  }
+}

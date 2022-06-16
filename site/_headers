@@ -1,0 +1,2 @@
+/*
+ Content-Security-Policy: default-src 'self' 'sha256-cPURm/QXEP2IBpCZsTMghE+xq/Bm/9wRbJfn+NwRKMY=' https://rsms.me; 
